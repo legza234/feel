@@ -2,6 +2,7 @@ import 'package:feel/provider/locale_provider.dart';
 import 'package:feel/provider/them_provider.dart';
 import 'package:feel/screens/drawer_screen.dart';
 import 'package:feel/screens/intro_screen.dart';
+import 'package:feel/screens/spalsh_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'screens/home_screen.dart';
@@ -40,7 +41,7 @@ class MyApp extends StatelessWidget {
         GlobalCupertinoLocalizations.delegate,
       ],
       theme: themeProvider.currentTheme,
-      home: const IntroScreen(),
+      home: const SplashScreen(),
     );
   }
 }
